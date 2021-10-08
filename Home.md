@@ -18,9 +18,11 @@ We welcome contributions!  Contributions should follow the general outlines of t
 
 * Unit tests must be runnable under both the [unittest](https://docs.python.org/3/library/unittest.html#module-unittest) and [PyTest](https://docs.pytest.org/en/stable/) frameworks.
 
-* Both [PyLint](https://www.pylint.org) and [Flake8](https://flake8.pycqa.org/en/latest/) are used to check code style and formatting according to rules in https://github.com/stan-dev/cmdstanpy/blob/develop/.pylintrc  and https://github.com/stan-dev/cmdstanpy/blob/a6e09190af555aa6d05993d630ebf39a3d4bb867/.travis.yml#L30
+* Code should follow standard formatting conventions and provide type hints for all variables.  To adhere to formatting standards, we recommend using tools [black](https://black.readthedocs.io/en/stable/) and [isort](https://pycqa.github.io/isort/).  The following code-checker tools are used:
 
-
+  - [Flake8](https://flake8.pycqa.org/en/latest/) checks code style and formatting 
+  - [PyLint](https://www.pylint.org) checks formatting and many additional checks.  See [PyLint configuration file]( https://github.com/stan-dev/cmdstanpy/blob/develop/.pylintrc) and https://github.com/stan-dev/cmdstanpy/blob/a6e09190af555aa6d05993d630ebf39a3d4bb867/.travis.yml#L30
+  - [MyPy](https://github.com/python/mypy) is a static type checker
 ### Documentation
 
 CmdStanPy uses [Sphinx](https://www.sphinx-doc.org/en/master/) to generate the docs.
